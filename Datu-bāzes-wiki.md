@@ -1,1 +1,0 @@
-Esiet sveicināti!
