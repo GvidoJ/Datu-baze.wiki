@@ -5,4 +5,5 @@
 4. Pēc prototipa, izveidojām github, lai būtu kur likt failus, priekš citiem, varbūt.
 5. Pēc tā, sāku veidot datu bāzi, caur Visual Studio Code un rakstot Html, Css, Java.
 * **Datu bāzes loģiskais modelis:** https://github.com/GvidoJ/Datu-baze
+* **Prototips:**
 
